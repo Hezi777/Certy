@@ -1,11 +1,27 @@
 <p align="center">
-  <img src="src-tauri/icons/icon.png" width="96" alt="Certy logo">
+  <img src="src-tauri/icons/icon.png" width="128" alt="Certy logo">
 </p>
 
 <h1 align="center">Certy</h1>
 
 <p align="center">
   Know before your API tokens, certificates and passwords expire. A local, encrypted Windows app.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tauri_2-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri 2">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge" alt="platform: Windows">
+  <img src="https://img.shields.io/github/actions/workflow/status/Hezi777/Certy/windows.yml?style=for-the-badge&label=installers" alt="Windows installers build">
+</p>
+
+<p align="center">
+  <a href="#features">Features</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#status">Status</a>
 </p>
 
 ![Certy's overview screen, showing which secrets need attention and what expires next](docs/screenshots/overview-dark.png)
@@ -56,7 +72,13 @@ Run the **Windows installers** workflow in GitHub Actions, or push a `v*` tag. T
 
 ## Tech stack
 
-Tauri 2, Rust, SQLite, React 19, TypeScript, Vite, Tailwind CSS 4, shadcn/ui, Vitest.
+| Layer | Technology |
+|---|---|
+| Desktop shell | Tauri 2 |
+| Backend | Rust, SQLite, AES-GCM, Windows Credential Manager |
+| Interface | React 19, TypeScript, Vite, Tailwind CSS 4, shadcn/ui |
+| Installers | NSIS and WiX, built in GitHub Actions |
+| Testing | Vitest, `cargo test` |
 
 ## Project structure
 
